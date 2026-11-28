@@ -1,4 +1,5 @@
 ## hello there :>
+<img width="675" height="1200" alt="0cbf5d0473d4d0bfcdefcce17b5bb729" src="https://github.com/user-attachments/assets/f3ad7780-1295-471a-bea8-0c178ed2e4c9" />
 
 <!--
 **laurapitulice/laurapitulice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
